@@ -20,6 +20,8 @@ import subprocess
 import sys
 import time
 
+import utils.transport
+import utils.session
 REPO = "Emmy123222/Stellar-MarketPay-"
 
 # Labels that already exist on the repo — we never invent new ones.
